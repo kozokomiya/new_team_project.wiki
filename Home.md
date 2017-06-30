@@ -1,5 +1,5 @@
 メンバー<br>
-小宮光三 <kozo.komiya@gmail.com> <a1711kk@aiit.ac.jp>
+小宮光三 <kozo.komiya@gmail.com> , <a1711kk@aiit.ac.jp>
 
 
 
